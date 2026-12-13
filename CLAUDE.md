@@ -6,7 +6,7 @@
 - Keep `Workspace` builds, UI, and rigs intact unless asked to modify them.
 
 # Architecture & workflow
-- One entry point per side: `src/server/Boot.server.luau` and `src/client/Boot.client.luau` initialise modules in order.
+- One entry point per side: `src/server/init.server.luau` and `src/client/init.client.luau` initialise modules in order.
 - Start every new module with `--!strict`.
 - Put tuning tables in `src/shared/Config/` and remote definitions/validation in `src/shared/Net.luau`.
 - Server owns currency, inventory, cooldowns, hits, and purchases; rate-limit remotes and never trust client amounts.
